@@ -1,0 +1,59 @@
+# ROS 2 build outputs
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# Python cache
+**/__pycache__/
+*.pyc
+
+# Virtual environments
+.venv*/
+
+# Windows metadata
+*.Zone.Identifier
+
+# Local editor/system files
+.DS_Store
+Thumbs.db
+
+# Local Codex/agent metadata
+.agents/
+.codex/
+^O
+# ROS 2 build outputs
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# Python cache
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Python virtual environments
+.venv/
+venv/
+
+# Compiled files
+*.o
+*.so
+*.a
+*.bin
+*.elf
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+*.Zone.Identifier
+
+# Temporary files
+*.tmp
+*.bak
+
+# Local agent metadata
+.agents/
